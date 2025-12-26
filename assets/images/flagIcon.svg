@@ -1,0 +1,29 @@
+<svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3948_60232)">
+<g filter="url(#filter0_di_3948_60232)">
+<path d="M16.4058 3.28125C17.1513 3.28125 17.5406 4.144 17.0909 4.70138L17.0244 4.77487L13.7064 8.09375L17.0244 11.4126C17.552 11.9394 17.2169 12.8249 16.5055 12.901L16.4058 12.9062H5.03076V18.1562C5.03073 18.3706 4.95205 18.5774 4.80964 18.7376C4.66722 18.8977 4.47098 19 4.25814 19.0251L4.15576 19.0312C3.94145 19.0312 3.73459 18.9525 3.57444 18.8101C3.41428 18.6677 3.31196 18.4715 3.28689 18.2586L3.28076 18.1562V4.15625C3.28079 3.94193 3.35947 3.73508 3.50189 3.57492C3.6443 3.41477 3.84054 3.31245 4.05339 3.28737L4.15576 3.28125H16.4058Z" fill="#F47575"/>
+</g>
+<path d="M3.28125 18.1558V4.15604C3.28125 3.67279 3.67279 3.28125 4.15604 3.28125C4.63929 3.28125 5.03082 3.67279 5.03082 4.15604V18.1558C5.03082 18.6391 4.63929 19.0312 4.15604 19.0312C3.67279 19.0312 3.28125 18.6391 3.28125 18.1558Z" fill="#F47575"/>
+</g>
+<defs>
+<filter id="filter0_di_3948_60232" x="1.96826" y="1.96875" width="19.252" height="21" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1.3125" dy="1.3125"/>
+<feGaussianBlur stdDeviation="1.3125"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.556863 0 0 0 0 0.556863 0 0 0 0 0.556863 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3948_60232"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3948_60232" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="2.625" dy="2.625"/>
+<feGaussianBlur stdDeviation="1.3125"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="shape" result="effect2_innerShadow_3948_60232"/>
+</filter>
+<clipPath id="clip0_3948_60232">
+<rect width="21" height="21" fill="white"/>
+</clipPath>
+</defs>
+</svg>

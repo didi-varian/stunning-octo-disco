@@ -1,0 +1,79 @@
+{
+  "project_info": {
+    "project_number": "686521591383",
+    "project_id": "aikaiwa-proj",
+    "storage_bucket": "aikaiwa-proj.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686521591383:android:8c269aea70b1493d0e2512",
+        "android_client_info": {
+          "package_name": "com.aikaiwa.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "686521591383-1vv2vbaqh785ag56is95u0eukjsnn5j5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aikaiwa.app",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "686521591383-bmblokr7d3ovqt1886m6bbvvgbnou8r9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aikaiwa.app",
+            "certificate_hash": "6cc50ae3127008bad0c79575e898ca2ea4c5e28f"
+          }
+        },
+        {
+          "client_id": "686521591383-hsokis1h3nsmmn7t3rklrj59ngpsrigl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aikaiwa.app",
+            "certificate_hash": "0af22d824c7472df98f0a53b1fa81a92d842c3a4"
+          }
+        },
+        {
+          "client_id": "686521591383-m85o4bc67kfssgh0slhgutrj6ohrp8tn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aikaiwa.app",
+            "certificate_hash": "99c92fcfbfd635da800d6f71abf50692114f8f5a"
+          }
+        },
+        {
+          "client_id": "686521591383-lqd71g335rmop52o13emog1477hgu4l0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG8fJA9vrx8o34YNI23aEARd03f7jOlXc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "686521591383-lqd71g335rmop52o13emog1477hgu4l0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "686521591383-2om33fjed0mp3g6dg2doku92b2qoaehi.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.aikaiwa.app",
+                "app_store_id": "6751478599"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

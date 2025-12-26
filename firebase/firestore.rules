@@ -1,0 +1,223 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{document} {
+      allow create: if request.auth.uid == document;
+      allow read: if request.auth != null;
+      allow write: if request.auth.uid == document;
+      allow delete: if false;
+    }
+
+    match /placementtest_rules/{document} {
+      allow create: if request.auth != null;
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      allow delete: if false;
+    }
+
+    match /personalization_rules/{document} {
+      allow create: if request.auth != null;
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      allow delete: if false;
+    }
+
+    match /freetalk_limit/{document} {
+      allow create: if request.auth != null;
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      allow delete: if false;
+    }
+
+    match /roleplay_lesson/{document} {
+      allow create: if request.auth != null;
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      allow delete: if false;
+    }
+
+    match /users/{parent}/notification/{document} {
+      allow create: if request.auth.uid == parent;
+      allow read: if request.auth != null;
+      allow write: if request.auth.uid == parent;
+      allow delete: if false;
+    }
+
+    match /{path=**}/notification/{document} {
+      allow read: if request.auth != null;
+    }
+
+
+    match /roleplay_lesson/{parent}/session/{document} {
+      allow create: if request.auth != null;
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      allow delete: if false;
+    }
+
+    match /{path=**}/session/{document} {
+      allow read: if request.auth != null;
+    }
+
+
+    match /users/{parent}/ai_teacher/{document} {
+      allow create: if request.auth.uid == parent;
+      allow read: if request.auth != null;
+      allow write: if request.auth.uid == parent;
+      allow delete: if false;
+    }
+
+    match /{path=**}/ai_teacher/{document} {
+      allow read: if request.auth != null;
+    }
+
+
+    match /users/{parent}/aiteacher_userprogress/{document} {
+      allow create: if request.auth.uid == parent;
+      allow read: if request.auth != null;
+      allow write: if request.auth.uid == parent;
+      allow delete: if false;
+    }
+
+    match /{path=**}/aiteacher_userprogress/{document} {
+      allow read: if request.auth != null;
+    }
+
+
+    match /levels/{document} {
+      allow create: if request.auth != null;
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      allow delete: if false;
+    }
+
+    match /levels/{parent}/chapter/{document} {
+      allow create: if request.auth != null;
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      allow delete: if false;
+    }
+
+    match /{path=**}/chapter/{document} {
+      allow read: if request.auth != null;
+    }
+
+
+    match /levels/{parent}/lesson/{document} {
+      allow create: if request.auth != null;
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      allow delete: if false;
+    }
+
+    match /{path=**}/lesson/{document} {
+      allow read: if request.auth != null;
+    }
+
+
+    match /users/{parent}/level_userprogress/{document} {
+      allow create: if request.auth.uid == parent;
+      allow read: if request.auth != null;
+      allow write: if request.auth.uid == parent;
+      allow delete: if false;
+    }
+
+    match /{path=**}/level_userprogress/{document} {
+      allow read: if request.auth != null;
+    }
+
+
+    match /users/{parent}/lesson_userprogress/{document} {
+      allow create: if request.auth.uid == parent;
+      allow read: if request.auth != null;
+      allow write: if request.auth.uid == parent;
+      allow delete: if false;
+    }
+
+    match /{path=**}/lesson_userprogress/{document} {
+      allow read: if request.auth != null;
+    }
+
+
+    match /users/{parent}/chapter_userprogress/{document} {
+      allow create: if request.auth.uid == parent;
+      allow read: if request.auth != null;
+      allow write: if request.auth.uid == parent;
+      allow delete: if false;
+    }
+
+    match /{path=**}/chapter_userprogress/{document} {
+      allow read: if request.auth != null;
+    }
+
+
+    match /leaderboard/{document} {
+      allow create: if request.auth != null;
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      allow delete: if false;
+    }
+
+    match /leaderboard/{parent}/user/{document} {
+      allow create: if request.auth != null;
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      allow delete: if false;
+    }
+
+    match /{path=**}/user/{document} {
+      allow read: if request.auth != null;
+    }
+
+
+    match /users/{parent}/badge/{document} {
+      allow create: if request.auth.uid == parent;
+      allow read: if request.auth != null;
+      allow write: if request.auth.uid == parent;
+      allow delete: if false;
+    }
+
+    match /{path=**}/badge/{document} {
+      allow read: if request.auth != null;
+    }
+
+
+    match /users/{parent}/feedback/{document} {
+      allow create: if request.auth.uid == parent;
+      allow read: if request.auth != null;
+      allow write: if request.auth.uid == parent;
+      allow delete: if false;
+    }
+
+    match /{path=**}/feedback/{document} {
+      allow read: if request.auth != null;
+    }
+
+
+    match /help_center/{document} {
+      allow create: if request.auth != null;
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      allow delete: if false;
+    }
+
+    match /help_center/{parent}/article/{document} {
+      allow create: if request.auth != null;
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      allow delete: if false;
+    }
+
+    match /{path=**}/article/{document} {
+      allow read: if request.auth != null;
+    }
+
+
+    match /support/{document} {
+      allow create: if request.auth != null;
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      allow delete: if false;
+    }
+  }
+}

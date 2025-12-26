@@ -1,0 +1,24 @@
+<svg width="21" height="30" viewBox="0 0 21 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_di_5004_60081)">
+<path d="M1.06746 20.2611C1.49071 25.0391 7.11571 27.67 10.291 27.67C21.4588 26.2416 20.693 17.2479 18.1949 11.6561C17.8552 10.8955 16.4009 11.5789 15.7038 12.035C15.2848 12.3092 15.1742 11.8093 15.1156 11.3121C14.4958 6.05364 12.0842 2.84932 10.1837 1.23842C9.19653 0.401641 8.29384 1.0919 8.06682 2.36598C7.80733 3.82226 7.09248 5.95039 5.22557 8.76973C2.89222 12.2934 0.571887 14.6666 1.06746 20.2611Z" fill="#FF9E2F"/>
+<path d="M7.86104 26.4303C9.64589 27.8975 12.2477 27.8975 14.0319 26.4303C15.8167 24.963 16.2694 22.4516 15.1061 20.4734L11.7518 15.4129C11.4637 14.9773 10.8689 14.8532 10.4238 15.1362C10.312 15.2075 10.2162 15.3017 10.1425 15.4129L6.78615 20.4734C5.62347 22.4516 6.07619 24.963 7.86104 26.4303Z" fill="#FFEA96"/>
+</g>
+<defs>
+<filter id="filter0_di_5004_60081" x="0.697596" y="-0.302404" width="21.2096" height="31.2096" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="0.302404" dy="0.302404"/>
+<feGaussianBlur stdDeviation="0.302404"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.556863 0 0 0 0 0.556863 0 0 0 0 0.556863 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_5004_60081"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_5004_60081" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="0.604809" dy="0.604809"/>
+<feGaussianBlur stdDeviation="0.302404"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="shape" result="effect2_innerShadow_5004_60081"/>
+</filter>
+</defs>
+</svg>

@@ -1,0 +1,4 @@
+NSCameraUsageDescription = "カメラの使用許可をお願いいたします";
+NSPhotoLibraryUsageDescription = "写真ライブラリを開く許可をお願いします";
+PermissionGroupNotification = "通知を送信する許可をお願いします";
+NSMicrophoneUsageDescription = "マイクにアクセスする許可をお願いします";

@@ -1,0 +1,4 @@
+NSCameraUsageDescription = "We’d like to ask for your permission to use your camera";
+NSPhotoLibraryUsageDescription = "We’d like to ask for your permission to open your photo library";
+PermissionGroupNotification = "We’d like to ask for your permission to send you notifications";
+NSMicrophoneUsageDescription = "We’d like to ask for your permission to access your microphone";

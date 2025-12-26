@@ -1,0 +1,27 @@
+<svg width="177" height="72" viewBox="0 0 177 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_di_1104_20696)">
+<rect x="2" y="2" width="169" height="64" rx="6.79646" fill="#F47575"/>
+<rect x="77.9912" y="15.2402" width="33.9823" height="22.6549" rx="3.39823" fill="#F2F5F7"/>
+<rect x="61" y="28.2666" width="33.9823" height="22.6549" rx="3.39823" fill="white"/>
+<path d="M68.5516 53.4698C68.1156 54.2249 67.0256 54.2249 66.5896 53.4698L65.1181 50.9211C64.6821 50.1659 65.2271 49.222 66.0991 49.222L69.0421 49.222C69.9141 49.222 70.4591 50.1659 70.0231 50.9211L68.5516 53.4698Z" fill="white"/>
+<path d="M107.065 40.4434C106.629 41.1986 105.539 41.1986 105.103 40.4434L103.632 37.8947C103.196 37.1396 103.741 36.1956 104.613 36.1956L107.556 36.1956C108.427 36.1956 108.972 37.1396 108.536 37.8947L107.065 40.4434Z" fill="#F2F5F7"/>
+</g>
+<defs>
+<filter id="filter0_di_1104_20696" x="0" y="0" width="177" height="72" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="2" dy="2"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.556863 0 0 0 0 0.556863 0 0 0 0 0.556863 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1104_20696"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1104_20696" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="4" dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="shape" result="effect2_innerShadow_1104_20696"/>
+</filter>
+</defs>
+</svg>
